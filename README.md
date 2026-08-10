@@ -56,22 +56,44 @@
 
 ## 🚀 Projets phares
 
-<p align="center">
-  <a href="https://github.com/Urich-loic/Workopia">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Urich-loic&repo=Workopia&theme=default&hide_border=true" width="45%" />
-  </a>
-  <a href="https://github.com/Urich-loic/Pos-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Urich-loic&repo=Pos-app&theme=default&hide_border=true" width="45%" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Urich-loic/expense-tracker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Urich-loic&repo=expense-tracker&theme=default&hide_border=true" width="45%" />
-  </a>
-  <a href="https://github.com/Urich-loic/fullstack-ecommerce">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Urich-loic&repo=fullstack-ecommerce&theme=default&hide_border=true" width="45%" />
-  </a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔹 [Workopia](https://github.com/Urich-loic/Workopia)
+Plateforme d'offres d'emploi complète.
+<br/>
+<img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🔹 [Pos-app](https://github.com/Urich-loic/Pos-app)
+Système de point de vente.
+<br/>
+<img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔹 [expense-tracker](https://github.com/Urich-loic/expense-tracker)
+Application de suivi de dépenses.
+<br/>
+<img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🔹 [fullstack-ecommerce](https://github.com/Urich-loic/fullstack-ecommerce)
+Boutique en ligne full stack.
+<br/>
+<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+
+</td>
+</tr>
+</table>
 
 <br/>
 
